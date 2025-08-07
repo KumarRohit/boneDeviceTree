@@ -1,0 +1,63 @@
+{
+  "recommendations": [
+    // PlatformIO - Essential for Arduino/ESP8266 development
+    "platformio.platformio-ide",
+    
+    // C/C++ Development
+    "ms-vscode.cpptools",
+    "ms-vscode.cpptools-extension-pack",
+    "ms-vscode.cmake-tools",
+    
+    // Arduino specific
+    "vsciot-vscode.vscode-arduino",
+    
+    // Code Quality and IntelliSense
+    "ms-vscode.vscode-clangd",
+    "llvm-vs-code-extensions.vscode-clangd",
+    
+    // Git Integration
+    "eamodio.gitlens",
+    "github.vscode-pull-request-github",
+    
+    // Serial Monitor and Hardware Tools
+    "ms-vscode.vscode-serial-monitor",
+    "webfreak.debug",
+    
+    // Markdown and Documentation
+    "yzhang.markdown-all-in-one",
+    "bierner.markdown-mermaid",
+    "davidanson.vscode-markdownlint",
+    
+    // JSON and Configuration
+    "ms-vscode.vscode-json",
+    
+    // Circuit Design and Simulation
+    "circuitdiagram.circuit-diagram",
+    
+    // Hex and Binary Editors
+    "ms-vscode.hexeditor",
+    
+    // Code Formatting and Style
+    "xaver.clang-format",
+    "ms-vscode.vscode-clangd",
+    
+    // Debugging and Analysis
+    "ms-vscode.cpptools-themes",
+    "vadimcn.vscode-lldb",
+    
+    // Project Management
+    "alefragnani.project-manager",
+    "gruntfuggly.todo-tree",
+    
+    // Hardware Documentation
+    "bierner.docs-view",
+    "ms-vscode.live-server",
+    
+    // ESP32/ESP8266 Specific
+    "espressif.esp-idf-extension"
+  ],
+  
+  "unwantedRecommendations": [
+    "ms-vscode.vscode-arduino"
+  ]
+}
