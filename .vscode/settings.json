@@ -1,0 +1,157 @@
+{
+  // PlatformIO Configuration
+  "platformio-ide.useBuiltinPIOCore": true,
+  "platformio-ide.useDevelopmentPIOCore": false,
+  "platformio-ide.autoRebuildAutocompleteIndex": true,
+  "platformio-ide.enableTelemetry": false,
+  "platformio-ide.customPATH": "/home/ubuntu/.local/bin",
+  
+  // C/C++ Configuration
+  "C_Cpp.intelliSenseEngine": "default",
+  "C_Cpp.autocomplete": "default",
+  "C_Cpp.errorSquiggles": "enabled",
+  "C_Cpp.dimInactiveRegions": true,
+  "C_Cpp.enhancedColorization": "enabled",
+  "C_Cpp.default.cppStandard": "c++17",
+  "C_Cpp.default.cStandard": "c11",
+  "C_Cpp.default.intelliSenseMode": "gcc-x64",
+  
+  // Editor Configuration
+  "editor.tabSize": 2,
+  "editor.insertSpaces": true,
+  "editor.detectIndentation": true,
+  "editor.formatOnSave": true,
+  "editor.formatOnPaste": true,
+  "editor.wordWrap": "on",
+  "editor.rulers": [80, 120],
+  "editor.minimap.enabled": true,
+  "editor.bracketPairColorization.enabled": true,
+  "editor.guides.bracketPairs": true,
+  
+  // File Associations for Arduino/ESP8266
+  "files.associations": {
+    "*.ino": "cpp",
+    "*.h": "c",
+    "*.hpp": "cpp",
+    "*.cpp": "cpp",
+    "*.c": "c",
+    "platformio.ini": "ini",
+    "*.fzz": "xml"
+  },
+  
+  // File Exclusions
+  "files.exclude": {
+    "**/.pio": true,
+    "**/build": true,
+    "**/.pioenvs": true,
+    "**/.piolibdeps": true,
+    "**/.vscode/.browse.c_cpp.db*": true,
+    "**/.vscode/c_cpp_properties.json": true,
+    "**/.vscode/launch.json": true
+  },
+  
+  // Search Configuration
+  "search.exclude": {
+    "**/.pio": true,
+    "**/build": true,
+    "**/.pioenvs": true,
+    "**/.piolibdeps": true,
+    "**/node_modules": true
+  },
+  
+  // Terminal Configuration
+  "terminal.integrated.defaultProfile.linux": "bash",
+  "terminal.integrated.env.linux": {
+    "PATH": "${env:PATH}:/home/ubuntu/.local/bin"
+  },
+  
+  // Git Configuration
+  "git.enableSmartCommit": true,
+  "git.confirmSync": false,
+  "git.autofetch": true,
+  
+  // Serial Monitor
+  "vscode-serial-monitor.baudRate": 115200,
+  "vscode-serial-monitor.lineEnding": "CRLF",
+  
+  // Markdown Configuration
+  "markdown.preview.fontSize": 14,
+  "markdown.preview.lineHeight": 1.6,
+  "markdown.extension.toc.updateOnSave": true,
+  
+  // Code Formatting
+  "clang-format.executable": "/usr/bin/clang-format",
+  "clang-format.style": "{ BasedOnStyle: Google, IndentWidth: 2, ColumnLimit: 80 }",
+  
+  // IntelliSense Configuration
+  "C_Cpp.default.compilerPath": "/usr/bin/gcc",
+  "C_Cpp.default.includePath": [
+    "${workspaceFolder}/**",
+    "/home/ubuntu/.platformio/packages/framework-arduinoespressif8266/cores/esp8266",
+    "/home/ubuntu/.platformio/packages/framework-arduinoespressif8266/libraries/**",
+    "/home/ubuntu/.platformio/packages/toolchain-xtensa/xtensa-lx106-elf/include/**"
+  ],
+  
+  // Debugging Configuration
+  "debug.allowBreakpointsEverywhere": true,
+  "debug.console.fontSize": 12,
+  
+  // Project Management
+  "projectManager.groupList": true,
+  "projectManager.sortList": "Name",
+  
+  // TODO Tree Configuration
+  "todo-tree.general.tags": [
+    "TODO",
+    "FIXME",
+    "NOTE",
+    "HACK",
+    "BUG",
+    "SAFETY"
+  ],
+  "todo-tree.highlights.customHighlight": {
+    "SAFETY": {
+      "icon": "alert",
+      "iconColour": "red",
+      "foreground": "white",
+      "background": "red"
+    }
+  },
+  
+  // Hardware-specific settings
+  "arduino.path": "/usr/bin/arduino",
+  "arduino.commandPath": "arduino",
+  "arduino.logLevel": "info",
+  
+  // JSON Configuration
+  "json.schemas": [
+    {
+      "fileMatch": ["platformio.ini"],
+      "url": "https://raw.githubusercontent.com/platformio/platformio-core/develop/platformio/assets/schema/platformio.json"
+    }
+  ],
+  
+  // Workspace specific
+  "workbench.colorTheme": "Default Dark+",
+  "workbench.iconTheme": "vs-seti",
+  "workbench.startupEditor": "readme",
+  
+  // Language specific formatting
+  "[cpp]": {
+    "editor.defaultFormatter": "xaver.clang-format",
+    "editor.formatOnSave": true
+  },
+  "[c]": {
+    "editor.defaultFormatter": "xaver.clang-format",
+    "editor.formatOnSave": true
+  },
+  "[json]": {
+    "editor.defaultFormatter": "ms-vscode.vscode-json",
+    "editor.formatOnSave": true
+  },
+  "[markdown]": {
+    "editor.defaultFormatter": "yzhang.markdown-all-in-one",
+    "editor.formatOnSave": true,
+    "editor.wordWrap": "on"
+  }
+}
